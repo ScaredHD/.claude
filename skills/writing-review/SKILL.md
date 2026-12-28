@@ -1,5 +1,5 @@
 ---
-name: text-review
+name: writing-review
 description: 完整审阅一篇已经写好的文章或文档（报告、介绍、设计文档、工作记录等）：先用 fact-check 核对正确性，再用 polish 润色语言。用户说"review 这篇文章""审一下这份文档""检查一下文档"时使用；writer skill 的复核阶段也用它。只需要其中一项时，直接用 fact-check 或 polish。
 argument-hint: "<文字：文件路径，可指定章节> [读者是谁] [一手素材：源码、数据、原始记录的位置] [只要意见，不修改]"
 ---
